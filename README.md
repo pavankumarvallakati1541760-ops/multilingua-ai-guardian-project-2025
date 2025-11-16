@@ -7,10 +7,10 @@ This repository contains the backend (Python) and frontend (web) code for the pr
 
 ## 🚀 Features
 
-- 🎤 Record audio from the browser
-- 🌐 Support for multiple languages (update this list as you implement them)
-- 🧠 AI-based processing pipeline (speech-to-text / analysis)
-- 📊 Simple UI for testing and demonstrations
+- 🎤 Record audio from the browser  
+- 🌐 Support for multiple languages (update this list as you add them)  
+- 🧠 AI-based processing pipeline (speech-to-text / analysis)  
+- 📊 Simple UI for testing and demonstrations  
 
 ---
 
